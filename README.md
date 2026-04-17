@@ -134,8 +134,8 @@ browserStack: {
 * Karma works best for browser-based unit testing
 * For modern end-to-end testing, consider:
 
-  * Playwright
-  * Cypress
+  - [Playwright](https://playwright.dev/)
+  - [Cypress](https://www.cypress.io/)
 
 ---
 
